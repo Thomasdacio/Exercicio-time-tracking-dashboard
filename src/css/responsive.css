@@ -1,0 +1,111 @@
+@media (max-width: 782px) {
+    .container {
+        display: grid;
+        grid-template-areas:
+            "profile"
+            "work"
+            "play"
+            "study"
+            "exercise"
+            "social"
+            "self-care";
+        gap: 0rem;
+        margin: 8rem;
+    }
+
+    /* <------ Cards - Profile ------> */
+
+    .card-perfil {
+        margin-bottom: 1rem;
+    }
+
+    .perfil {
+        display: flex;
+        flex-direction: row;
+        min-width: 32.5rem;
+        padding: 3rem 3rem 3.3rem;
+    }
+
+    .perfil img {
+        width: 7rem;
+        height: 7rem;
+        margin: 0 1.5rem 0 0;
+    }
+
+    .perfil .textos {
+        padding: 1rem 0;
+    }
+
+    .perfil .textos .texto {
+        margin-bottom: 2rem;
+    }
+
+    .perfil .nome {
+        font-size: 2.4rem;
+        margin: 0;
+    }
+
+    .menu ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding-left: .5rem;
+    }
+
+    .menu button {
+        margin-bottom: 1rem;
+    }
+
+    /* <------ Cards - Activities ------> */
+
+    .atividade {
+        padding: 3rem 3rem 2rem;
+        transform: translateY(-2rem);
+    }
+
+    .atividade .atividade-superior {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: .5rem;
+    }
+
+    .atividade .atividade-inferior {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .atividade h1 {
+        font-size: 3.5rem;
+        font-weight: 300;
+        margin-bottom: .5rem;
+    }
+
+    .card {
+        min-width: 25.5rem;
+    }
+
+    .card .icone-work,
+    .card .icone-play,
+    .card .icone-study {
+        height: 6rem;
+        background-size: 25%;
+        background-position: right 2rem bottom -.3rem;
+    }
+
+    .card .icone-exercise {
+        height: 6rem;
+        background-position: right 2rem bottom 0rem;
+    }
+
+    .card .icone-social {
+        height: 6rem;
+        background-position: right 2rem bottom -4rem;
+    }
+
+    .card .icone-self-care {
+        height: 6rem;
+        background-position: right 2rem bottom 0rem;
+    }
+
+}

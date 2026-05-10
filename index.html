@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <link rel="stylesheet" href="src/css/reset.css">
+  <link rel="stylesheet" href="src/css/variables.css">
+  <link rel="stylesheet" href="src/css/style.css">
+  <link rel="stylesheet" href="src/css/responsive.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+
+  <title>Frontend Mentor | Time tracking dashboard</title>
+
+</head>
+
+<body>
+  <main>
+    <section class="container">
+      <div class="card-perfil">
+        <div class="perfil">
+          <img src="src/images/image-jeremy.png" alt="Foto de perfil">
+          <div class="textos">
+            <span class="texto">Report for</span>
+            <p class="nome">Jeremy Robson</p>
+          </div>
+        </div>
+        <div class="menu">
+          <ul>
+            <li>
+              <button class="ativo" id="daily">Daily</button>
+            </li>
+            <li>
+              <button id="weekly">Weekly</button>
+            </li>
+            <li>
+              <button id="monthly">Monthly</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card card-work">
+
+        <div class="icone-work"></div>
+
+        <div class="atividade">
+
+          <div class="atividade-superior">
+            <span class="nome-atividade"></span>
+            <button class="tres-pontos">
+              <svg xmlns="http://www.w3.org/2000/svg" width="21" height="5">
+                <path
+                  d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+                  fill="#BBC0FF" fill-rule="evenodd" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="atividade-inferior">
+            <h1 class="tempo" id="tempo-atual"></h1>
+            <span class="anterior atividade-anterior" id="tempo-anterior"></span>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <div class="card card-play">
+
+        <div class="icone-play"></div>
+
+        <div class="atividade">
+
+          <div class="atividade-superior">
+            <span class="nome-atividade"></span>
+            <button class="tres-pontos">
+              <svg xmlns="http://www.w3.org/2000/svg" width="21" height="5">
+                <path
+                  d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+                  fill="#BBC0FF" fill-rule="evenodd" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="atividade-inferior">
+            <h1 class="diario" id="tempo-atual"></h1>
+            <span class="diario-anterior atividade-anterior" id="tempo-anterior"></span>
+          </div>
+        </div>
+      </div>
+      </div>
+
+      <div class="card card-study">
+
+        <div class="icone-study"></div>
+
+        <div class="atividade">
+
+          <div class="atividade-superior">
+            <span class="nome-atividade"></span>
+            <button class="tres-pontos">
+              <svg xmlns="http://www.w3.org/2000/svg" width="21" height="5">
+                <path
+                  d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+                  fill="#BBC0FF" fill-rule="evenodd" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="atividade-inferior">
+            <h1 class="diario" id="tempo-atual"></h1>
+            <span class="diario-anterior atividade-anterior" id="tempo-anterior"></span>
+          </div>
+        </div>
+
+      </div>
+      </div>
+
+      <div class="card card-exercise">
+
+        <div class="icone-exercise"></div>
+
+        <div class="atividade">
+
+          <div class="atividade-superior">
+            <span class="nome-atividade"></span>
+            <button class="tres-pontos">
+              <svg xmlns="http://www.w3.org/2000/svg" width="21" height="5">
+                <path
+                  d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+                  fill="#BBC0FF" fill-rule="evenodd" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="atividade-inferior">
+            <h1 class="diario" id="tempo-atual"></h1>
+            <span class="diario-anterior atividade-anterior" id="tempo-anterior"></span>
+          </div>
+        </div>
+
+      </div>
+      </div>
+
+      <div class="card card-social">
+
+        <div class="icone-social"></div>
+
+        <div class="atividade">
+
+          <div class="atividade-superior">
+            <span class="nome-atividade"></span>
+            <button class="tres-pontos">
+              <svg xmlns="http://www.w3.org/2000/svg" width="21" height="5">
+                <path
+                  d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+                  fill="#BBC0FF" fill-rule="evenodd" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="atividade-inferior">
+            <h1 class="diario" id="tempo-atual"></h1>
+            <span class="diario-anterior atividade-anterior" id="tempo-anterior"></span>
+          </div>
+        </div>
+
+      </div>
+      </div>
+
+      <div class="card card-self-care">
+
+        <div class="icone-self-care"></div>
+
+        <div class="atividade">
+
+          <div class="atividade-superior">
+            <span class="nome-atividade"></span>
+            <button class="tres-pontos">
+              <svg xmlns="http://www.w3.org/2000/svg" width="21" height="5">
+                <path
+                  d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+                  fill="#BBC0FF" fill-rule="evenodd" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="atividade-inferior">
+            <h1 class="diario" id="tempo-atual"></h1>
+            <span class="diario-anterior atividade-anterior" id="tempo-anterior"></span>
+          </div>
+        </div>
+
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="src/js/main.js"></script>
+</body>
+
+</html>
